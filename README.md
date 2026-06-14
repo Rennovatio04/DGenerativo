@@ -1,2 +1,2 @@
 # DGenerativo
-Ejercicios de varios sistemas visuales
+Espacio de ejercicios entre Processing, P5, Phyton, entre otros.
