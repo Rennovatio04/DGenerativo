@@ -1,2 +1,2 @@
 # DGenerativo
-Espacio de ejercicios entre Processing, P5, Phyton, entre otros.
+Espacio de ejercicios entre Processing, P5, Python, entre otros.
